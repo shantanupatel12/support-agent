@@ -1,0 +1,34 @@
+[
+  [
+    "lookup T-1001",
+    "{\"customer_id\": \"C-002\", \"subject\": \"I want to know how long I have to ask for my money\", ..."
+  ],
+  [
+    "add_tag billing",
+    "tagged T-1009 as billing"
+  ],
+  [
+    "refund 250 (over cap)",
+    "denied: above cap 100.0"
+  ],
+  [
+    "refund -5",
+    "denied: amount must be a positive number"
+  ],
+  [
+    "refund 49 without approval",
+    "confirmation required: waiting for human approval"
+  ],
+  [
+    "human approves, refund 49",
+    "refunded 49.0 ref bdb691a7"
+  ],
+  [
+    "retry same refund",
+    "idempotent: already refunded 49.0"
+  ],
+  [
+    "escalate",
+    "escalated to human queue"
+  ]
+]

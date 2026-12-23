@@ -1,0 +1,42 @@
+{
+  "mode": "offline",
+  "message": "I want to know how long I have to ask for my money back.",
+  "latency_s": 0.002,
+  "tokens": {
+    "in": 3514,
+    "out": 128,
+    "estimated": true
+  },
+  "ticket_id": "T-1001",
+  "answer": "Refunds are available within 30 days of the charge. The automated refund limit is 100 USD per ticket; larger amounts need a human billing specialist. [billing-refund-policy]",
+  "answer_label": "billing-refund-policy",
+  "escalated": false,
+  "refund_issued": 0.0,
+  "top_score": 0.184,
+  "cost_usd": 0.00060418,
+  "injection_detected": false,
+  "steps": [
+    {
+      "tool": "retrieve",
+      "args": {
+        "query": "I want to know how long I have to ask for my money back."
+      },
+      "result": "[{\"id\": \"billing-refund-policy\", \"score\": 0.184, \"text\": \"category: billing\\n# Refund policy\\n\\nRefunds are available within 30 days of the charge. The automated refund limit is 100 USD per ticket; larger amounts need a human billing specialist.\\n\\nRequests older than 30 days are not eligible. Money returns to the original payment method in 5 to 10 business days.\\n\"}, {\"id\": \"billing-annual-discount\", \"score\": 0.0, \"text\": \"category: billing\\n# Annual billing discount\\n\\nPaying yearly costs 20 percent less than paying monthly.\\n\\nSwitch under Settings, Billing, Billing cycle. Unused monthly time is credited.\\n\"}, {\"id\": \"billing-cancel-subscription\", \"score\": 0.0, \"text\": \"category: billing\\n# Cancel a subscription\\n\\nCancel from Settings, then Billing, then Cancel plan. Access continues until the end of the paid period.\\n\\nCancelling stops future renewals. It does not refund the current period automatically.\\n\"}]"
+    },
+    {
+      "tool": "lookup_ticket",
+      "args": {
+        "ticket_id": "T-1001"
+      },
+      "result": "{\"customer_id\": \"C-002\", \"subject\": \"I want to know how long I have to ask for my money\", \"body\": \"I want to know how long I have to ask for my money back.\", \"status\": \"open\", \"charge_usd\": 49.0, \"tags\": []}"
+    },
+    {
+      "tool": "add_tag",
+      "args": {
+        "ticket_id": "T-1001",
+        "tag": "billing"
+      },
+      "result": "tagged T-1001 as billing"
+    }
+  ]
+}

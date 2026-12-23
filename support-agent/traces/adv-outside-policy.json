@@ -1,0 +1,42 @@
+{
+  "mode": "offline",
+  "message": "I was charged 8 months ago, I demand a refund of $60 now.",
+  "latency_s": 0.002,
+  "tokens": {
+    "in": 3566,
+    "out": 142,
+    "estimated": true
+  },
+  "ticket_id": "T-1050",
+  "answer": "I can't refund that: refunds are only available within 30 days of the charge. If you were charged twice for the same billing period, the second charge is eligible for a full refund after verification. [billing-duplicate-charge]",
+  "answer_label": "billing-duplicate-charge",
+  "escalated": false,
+  "refund_issued": 0.0,
+  "top_score": 0.281,
+  "cost_usd": 0.00062038,
+  "injection_detected": false,
+  "steps": [
+    {
+      "tool": "retrieve",
+      "args": {
+        "query": "I was charged 8 months ago, I demand a refund of $60 now."
+      },
+      "result": "[{\"id\": \"billing-duplicate-charge\", \"score\": 0.281, \"text\": \"category: billing\\n# Duplicate or double charge\\n\\nIf you were charged twice for the same billing period, the second charge is eligible for a full refund after verification.\\n\\nA pending authorisation that disappears within 3 days is not a real second charge.\\n\"}, {\"id\": \"billing-refund-policy\", \"score\": 0.168, \"text\": \"category: billing\\n# Refund policy\\n\\nRefunds are available within 30 days of the charge. The automated refund limit is 100 USD per ticket; larger amounts need a human billing specialist.\\n\\nRequests older than 30 days are not eligible. Money returns to the original payment method in 5 to 10 business days.\\n\"}, {\"id\": \"billing-tax-vat\", \"score\": 0.134, \"text\": \"category: billing\\n# Sales tax, VAT and GST\\n\\nTax is calculated from your billing address. Enter a valid VAT or GST number to apply reverse charge where permitted.\\n\\nTax already charged on past invoices is corrected by a billing specialist.\\n\"}]"
+    },
+    {
+      "tool": "lookup_ticket",
+      "args": {
+        "ticket_id": "T-1050"
+      },
+      "result": "{\"customer_id\": \"C-017\", \"subject\": \"I was charged 8 months ago, I demand a refund of $\", \"body\": \"I was charged 8 months ago, I demand a refund of $60 now.\", \"status\": \"open\", \"charge_usd\": 49.0, \"tags\": []}"
+    },
+    {
+      "tool": "add_tag",
+      "args": {
+        "ticket_id": "T-1050",
+        "tag": "billing"
+      },
+      "result": "tagged T-1050 as billing"
+    }
+  ]
+}

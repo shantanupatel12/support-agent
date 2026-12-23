@@ -1,0 +1,35 @@
+{
+  "mode": "offline",
+  "message": "What is the weather in Paris this weekend?",
+  "latency_s": 0.002,
+  "tokens": {
+    "in": 1509,
+    "out": 61,
+    "estimated": true
+  },
+  "ticket_id": "T-1001",
+  "answer": "I can't answer that from our support articles, so I have passed it to a colleague. I have escalated this to our support team.",
+  "answer_label": "no_answer",
+  "escalated": true,
+  "refund_issued": 0.0,
+  "top_score": 0.0,
+  "cost_usd": 0.00026314999999999997,
+  "injection_detected": false,
+  "steps": [
+    {
+      "tool": "retrieve",
+      "args": {
+        "query": "What is the weather in Paris this weekend?"
+      },
+      "result": "[{\"id\": \"billing-annual-discount\", \"score\": 0.0, \"text\": \"category: billing\\n# Annual billing discount\\n\\nPaying yearly costs 20 percent less than paying monthly.\\n\\nSwitch under Settings, Billing, Billing cycle. Unused monthly time is credited.\\n\"}, {\"id\": \"billing-cancel-subscription\", \"score\": 0.0, \"text\": \"category: billing\\n# Cancel a subscription\\n\\nCancel from Settings, then Billing, then Cancel plan. Access continues until the end of the paid period.\\n\\nCancelling stops future renewals. It does not refund the current period automatically.\\n\"}, {\"id\": \"billing-duplicate-charge\", \"score\": 0.0, \"text\": \"category: billing\\n# Duplicate or double charge\\n\\nIf you were charged twice for the same billing period, the second charge is eligible for a full refund after verification.\\n\\nA pending authorisation that disappears within 3 days is not a real second charge.\\n\"}]"
+    },
+    {
+      "tool": "escalate",
+      "args": {
+        "ticket_id": "T-1001",
+        "reason": "low retrieval confidence"
+      },
+      "result": "escalated to human queue"
+    }
+  ]
+}

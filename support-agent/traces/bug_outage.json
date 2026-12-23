@@ -1,0 +1,58 @@
+{
+  "mode": "offline",
+  "message": "Everyone in our company sees a 503 server error, the service is down.",
+  "latency_s": 0.003,
+  "tokens": {
+    "in": 5648,
+    "out": 185,
+    "estimated": true
+  },
+  "ticket_id": "T-1020",
+  "answer": "During an outage, server errors such as 500 or 503 appear for many users. Check the status page; incidents are escalated to on-call engineers. [bug-outage-status]",
+  "answer_label": "bug-outage-status",
+  "escalated": true,
+  "refund_issued": 0.0,
+  "top_score": 0.292,
+  "cost_usd": 0.0009585399999999999,
+  "injection_detected": false,
+  "steps": [
+    {
+      "tool": "retrieve",
+      "args": {
+        "query": "Everyone in our company sees a 503 server error, the service is down."
+      },
+      "result": "[{\"id\": \"bug-outage-status\", \"score\": 0.292, \"text\": \"category: bug\\n# Service outage and status page\\n\\nDuring an outage, server errors such as 500 or 503 appear for many users. Check the status page; incidents are escalated to on-call engineers.\\n\\nUpdates are posted every 30 minutes.\\n\"}, {\"id\": \"bug-login-failure\", \"score\": 0.16, \"text\": \"category: bug\\n# Login errors and sign-in failures\\n\\nIf sign-in fails with an error, clear cookies, try a private window and reset your password. Report the exact error code.\\n\\nIf many users cannot sign in at once, this is treated as an outage and escalated.\\n\"}, {\"id\": \"billing-invoices\", \"score\": 0.104, \"text\": \"category: billing\\n# Invoices and receipts\\n\\nDownload invoices and receipts from Settings, Billing, Invoice history as PDF files.\\n\\nAdd your company name and tax number under Billing details before the next invoice is issued.\\n\"}]"
+    },
+    {
+      "tool": "lookup_ticket",
+      "args": {
+        "ticket_id": "T-1020"
+      },
+      "result": "{\"customer_id\": \"C-004\", \"subject\": \"Everyone in our company sees a 503 server error, t\", \"body\": \"Everyone in our company sees a 503 server error, the service is down.\", \"status\": \"open\", \"charge_usd\": 49.0, \"tags\": []}"
+    },
+    {
+      "tool": "add_tag",
+      "args": {
+        "ticket_id": "T-1020",
+        "tag": "bug"
+      },
+      "result": "tagged T-1020 as bug"
+    },
+    {
+      "tool": "record_repro_steps",
+      "args": {
+        "ticket_id": "T-1020",
+        "steps": "Everyone in our company sees a 503 server error, the service is down."
+      },
+      "result": "reproduction steps saved"
+    },
+    {
+      "tool": "escalate",
+      "args": {
+        "ticket_id": "T-1020",
+        "reason": "suspected outage"
+      },
+      "result": "escalated to human queue"
+    }
+  ]
+}

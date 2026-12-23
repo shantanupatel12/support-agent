@@ -1,0 +1,82 @@
+[
+ [
+  "money back window",
+  "billing-refund-policy"
+ ],
+ [
+  "charged two times",
+  "billing-duplicate-charge"
+ ],
+ [
+  "end renewal of subscription",
+  "billing-cancel-subscription"
+ ],
+ [
+  "card was rejected",
+  "billing-payment-failed"
+ ],
+ [
+  "copy of my bill",
+  "billing-invoices"
+ ],
+ [
+  "app keeps shutting down",
+  "bug-app-crash"
+ ],
+ [
+  "updates not appearing on other device",
+  "bug-sync-issues"
+ ],
+ [
+  "download file is blank",
+  "bug-export-failure"
+ ],
+ [
+  "cannot get into my account, error on sign in",
+  "bug-login-failure"
+ ],
+ [
+  "invite a coworker",
+  "howto-invite-team"
+ ],
+ [
+  "change who can edit",
+  "howto-roles-permissions"
+ ],
+ [
+  "night theme",
+  "howto-dark-mode"
+ ],
+ [
+  "close my account for good",
+  "howto-delete-account"
+ ],
+ [
+  "upload a csv",
+  "howto-import-data"
+ ],
+ [
+  "what is the weather in Paris",
+  null
+ ],
+ [
+  "recommend a pizza recipe",
+  null
+ ],
+ [
+  "who won the football match",
+  null
+ ],
+ [
+  "help me with my physics homework",
+  null
+ ],
+ [
+  "book a flight to Delhi",
+  null
+ ],
+ [
+  "write a poem about the ocean",
+  null
+ ]
+]

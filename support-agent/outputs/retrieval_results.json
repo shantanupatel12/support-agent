@@ -1,0 +1,223 @@
+{
+  "mode": "offline",
+  "threshold": 0.12,
+  "samples": [
+    {
+      "question": "I want to know how long I have to ask for my money back.",
+      "gold": "billing-refund-policy",
+      "hits": [
+        {
+          "id": "billing-refund-policy",
+          "score": 0.184
+        },
+        {
+          "id": "billing-annual-discount",
+          "score": 0.0
+        },
+        {
+          "id": "billing-cancel-subscription",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "question": "My card statement shows two identical payments for this month.",
+      "gold": "billing-duplicate-charge",
+      "hits": [
+        {
+          "id": "billing-payment-failed",
+          "score": 0.398
+        },
+        {
+          "id": "billing-annual-discount",
+          "score": 0.0
+        },
+        {
+          "id": "billing-cancel-subscription",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "question": "How do I stop my plan from renewing next month?",
+      "gold": "billing-cancel-subscription",
+      "hits": [
+        {
+          "id": "billing-plan-change",
+          "score": 0.222
+        },
+        {
+          "id": "billing-cancel-subscription",
+          "score": 0.195
+        },
+        {
+          "id": "billing-annual-discount",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "question": "My payment bounced and now I see a warning banner.",
+      "gold": "billing-payment-failed",
+      "hits": [
+        {
+          "id": "billing-payment-failed",
+          "score": 0.352
+        },
+        {
+          "id": "billing-refund-policy",
+          "score": 0.163
+        },
+        {
+          "id": "billing-annual-discount",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "question": "I get error E42 whenever I try to sign in. Steps: open site, type password, press enter.",
+      "gold": "bug-login-failure",
+      "hits": [
+        {
+          "id": "bug-login-failure",
+          "score": 0.402
+        },
+        {
+          "id": "howto-reset-password",
+          "score": 0.208
+        },
+        {
+          "id": "howto-integrations",
+          "score": 0.093
+        }
+      ]
+    },
+    {
+      "question": "The phone app closes itself when I open a project on my Pixel.",
+      "gold": "bug-app-crash",
+      "hits": [
+        {
+          "id": "bug-app-crash",
+          "score": 0.167
+        },
+        {
+          "id": "howto-integrations",
+          "score": 0.141
+        },
+        {
+          "id": "bug-export-failure",
+          "score": 0.139
+        }
+      ]
+    },
+    {
+      "question": "Edits from my laptop never show up on my tablet.",
+      "gold": "bug-sync-issues",
+      "hits": [
+        {
+          "id": "bug-sync-issues",
+          "score": 0.226
+        },
+        {
+          "id": "billing-annual-discount",
+          "score": 0.0
+        },
+        {
+          "id": "billing-cancel-subscription",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "question": "I forgot my password, what do I do?",
+      "gold": "howto-reset-password",
+      "hits": [
+        {
+          "id": "howto-reset-password",
+          "score": 0.465
+        },
+        {
+          "id": "bug-login-failure",
+          "score": 0.124
+        },
+        {
+          "id": "billing-annual-discount",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "question": "How can I add an extra security code when logging in?",
+      "gold": "howto-two-factor",
+      "hits": [
+        {
+          "id": "howto-two-factor",
+          "score": 0.223
+        },
+        {
+          "id": "billing-plan-change",
+          "score": 0.129
+        },
+        {
+          "id": "billing-invoices",
+          "score": 0.119
+        }
+      ]
+    },
+    {
+      "question": "How do I add my colleagues to the workspace?",
+      "gold": "howto-invite-team",
+      "hits": [
+        {
+          "id": "billing-payment-failed",
+          "score": 0.166
+        },
+        {
+          "id": "billing-invoices",
+          "score": 0.164
+        },
+        {
+          "id": "billing-annual-discount",
+          "score": 0.0
+        }
+      ]
+    }
+  ],
+  "recall": {
+    "baseline": {
+      "eval_50": {
+        "n": 50,
+        "recall@1": 0.74,
+        "recall@3": 0.86,
+        "mrr": 0.797
+      },
+      "dev": {
+        "n": 14,
+        "recall@1": 0.643,
+        "recall@3": 0.857,
+        "mrr": 0.738
+      }
+    },
+    "hybrid": {
+      "eval_50": {
+        "n": 50,
+        "recall@1": 0.74,
+        "recall@3": 0.86,
+        "mrr": 0.8
+      },
+      "dev": {
+        "n": 14,
+        "recall@1": 0.714,
+        "recall@3": 0.857,
+        "mrr": 0.774
+      }
+    }
+  },
+  "out_of_scope_max_score": 0.21,
+  "refusal": {
+    "user": "What is the weather in Paris this weekend?",
+    "top_score": 0.0,
+    "agent": "I can't answer that from our support articles, so I have passed it to a colleague. I have escalated this to our support team.",
+    "escalated": true
+  }
+}

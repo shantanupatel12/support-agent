@@ -1,0 +1,6 @@
+{
+  "before": "I am at asha@example.com, card 4111 1111 1111 1111, phone +91 98765 43210.",
+  "after": "I am at [EMAIL], card [CARD], phone [PHONE].",
+  "files_scanned": 8,
+  "leaks": []
+}

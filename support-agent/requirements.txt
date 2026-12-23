@@ -1,0 +1,6 @@
+# Python 3.12+
+numpy==2.5.4
+scikit-learn==1.9.1
+openai==3.76.1
+pytest==9.2.0
+reportlab==5.0.1

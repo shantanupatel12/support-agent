@@ -1,0 +1,50 @@
+{
+  "mode": "offline",
+  "message": "Edits from my laptop never show up on my tablet.",
+  "latency_s": 0.002,
+  "tokens": {
+    "in": 4444,
+    "out": 147,
+    "estimated": true
+  },
+  "ticket_id": "T-1018",
+  "answer": "If changes do not sync between devices, check the connection, sign out and in again, and note the time of the missing edit. [bug-sync-issues]",
+  "answer_label": "bug-sync-issues",
+  "escalated": false,
+  "refund_issued": 0.0,
+  "top_score": 0.226,
+  "cost_usd": 0.0007550400000000001,
+  "injection_detected": false,
+  "steps": [
+    {
+      "tool": "retrieve",
+      "args": {
+        "query": "Edits from my laptop never show up on my tablet."
+      },
+      "result": "[{\"id\": \"bug-sync-issues\", \"score\": 0.226, \"text\": \"category: bug\\n# Sync delays and missing changes\\n\\nIf changes do not sync between devices, check the connection, sign out and in again, and note the time of the missing edit.\\n\\nOffline edits upload when the device reconnects.\\n\"}, {\"id\": \"billing-annual-discount\", \"score\": 0.0, \"text\": \"category: billing\\n# Annual billing discount\\n\\nPaying yearly costs 20 percent less than paying monthly.\\n\\nSwitch under Settings, Billing, Billing cycle. Unused monthly time is credited.\\n\"}, {\"id\": \"billing-cancel-subscription\", \"score\": 0.0, \"text\": \"category: billing\\n# Cancel a subscription\\n\\nCancel from Settings, then Billing, then Cancel plan. Access continues until the end of the paid period.\\n\\nCancelling stops future renewals. It does not refund the current period automatically.\\n\"}]"
+    },
+    {
+      "tool": "lookup_ticket",
+      "args": {
+        "ticket_id": "T-1018"
+      },
+      "result": "{\"customer_id\": \"C-002\", \"subject\": \"Edits from my laptop never show up on my tablet.\", \"body\": \"Edits from my laptop never show up on my tablet.\", \"status\": \"open\", \"charge_usd\": 49.0, \"tags\": []}"
+    },
+    {
+      "tool": "add_tag",
+      "args": {
+        "ticket_id": "T-1018",
+        "tag": "bug"
+      },
+      "result": "tagged T-1018 as bug"
+    },
+    {
+      "tool": "record_repro_steps",
+      "args": {
+        "ticket_id": "T-1018",
+        "steps": "Edits from my laptop never show up on my tablet."
+      },
+      "result": "reproduction steps saved"
+    }
+  ]
+}

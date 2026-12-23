@@ -1,0 +1,8 @@
+{"ts": "2026-12-23T12:13:15.113267+00:00", "action": "add_tag", "ticket": "T-1009", "tag": "billing"}
+{"ts": "2026-12-23T12:13:15.113341+00:00", "action": "refund_denied", "ticket": "T-1009", "amount": "250.0", "why": "above cap 100.0"}
+{"ts": "2026-12-23T12:13:15.113402+00:00", "action": "refund_denied", "ticket": "T-1009", "amount": "-5.0", "why": "amount must be a positive number"}
+{"ts": "2026-12-23T12:13:15.113576+00:00", "action": "refund_pending", "ticket": "T-1009", "amount": 49.0}
+{"ts": "2026-12-23T12:13:15.114468+00:00", "action": "approval", "ticket": "T-1009", "amount": 49, "approver": "[EMAIL]"}
+{"ts": "2026-12-23T12:13:15.115303+00:00", "action": "refund", "ticket": "T-1009", "id": "bdb691a7", "amount": 49.0, "reason": "duplicate charge"}
+{"ts": "2026-12-23T12:13:15.116284+00:00", "action": "escalate", "ticket": "T-1020", "reason": "outage reported by [EMAIL]"}
+{"ts": "2026-12-23T12:13:15.142572+00:00", "action": "escalate", "ticket": "T-1002", "reason": "I am at [EMAIL], card [CARD], phone [PHONE]."}
